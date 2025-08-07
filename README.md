@@ -41,6 +41,24 @@ The system is broken into independent services, each responsible for a specific 
 Make sure you have Java and Maven installed.
 
 1. Start **Eureka Server**
-   ```bash
    cd eureka-server
    mvn spring-boot:run
+2. Start Student Service
+  cd student-service
+   mvn spring-boot:run
+3. Start School Service
+  cd school-service
+  mvn spring-boot:run
+4. Start API Gateway
+  cd api-gateway
+  mvn spring-boot:run
+5. API Endpoints
+   Student Service
+   GET    /students
+   POST   /students
+6. School Service
+   GET    /schools
+   POST   /schools
+
+
+                                               Developed and maintained by RoshanG28
